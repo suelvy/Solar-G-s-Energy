@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolarGas Energy | Energia limpa e sustentável em Moçambique</title>
+    <meta name="description" content="A SolarGas Energy oferece soluções de energia limpa em Moçambique: kits biodigestores BioPower, fogões melhorados e sistemas solares para famílias, produtores e empresas.">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+    <!-- Ícones (Font Awesome) - deve vir antes do teu CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho (barra superior + idioma + menu) -->
+    <header>
+
+        <!-- Barra superior -->
+        <div class="top-bar">
+            <i class="fas fa-clock" aria-hidden="true"></i>
+            <span class="text-pt">Seg-Sex: 08:00-17:00 | Sáb/Dom/Feriados: Fechado</span>
+            <span class="text-en hidden">Mon-Fri: 08:00-17:00 | Sat/Sun/Holidays: Closed</span>
+        </div>
+
+        <!-- Seletor de idioma -->
+        <div class="language-selector">
+            <button type="button" class="lang-btn active" data-lang="pt" aria-label="Português">PT</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-label="English">ENG</button>
+        </div>
+
+        <!-- Logótipo + menu -->
+        <div class="container header-content">
+            <a href="inicio.html" class="logo">
+                <img src="img/logo.png" alt="Logotipo da SolarGas Energy">
+                <span>SolarGas Energy</span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <ul class="lista" id="menu-principal">
+                    <li>
+                        <a href="inicio.html" class="active" aria-current="page">
+                            <span class="text-pt">Início</span>
+                            <span class="text-en hidden">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">
+                            <span class="text-pt">Sobre</span>
+                            <span class="text-en hidden">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html">
+                            <span class="text-pt">Produtos</span>
+                            <span class="text-en hidden">Products</span>
+                        </a>
+                    </li>
+
+                    <!-- Dropdown de Serviços -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Serviços</span>
+                            <span class="text-en hidden">Services</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="serviços.html">
+                                    <i class="fas fa-cogs" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços</span>
+                                    <span class="text-en hidden">Services</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="serviços-extra.html">
+                                    <i class="fas fa-water" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços Extras</span>
+                                    <span class="text-en hidden">Extra Services</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown de Projectos -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Projectos</span>
+                            <span class="text-en hidden">Projects</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="projectos.html">
+                                    <i class="fas fa-clipboard-list" aria-hidden="true"></i>
+                                    <span class="text-pt">Nossos Projectos</span>
+                                    <span class="text-en hidden">Our Projects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="galeria-projectos.html">
+                                    <i class="fas fa-images" aria-hidden="true"></i>
+                                    <span class="text-pt">Galeria Projectos</span>
+                                    <span class="text-en hidden">Projects Gallery</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            <span class="text-pt">Contacto</span>
+                            <span class="text-en hidden">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <!-- Ajusta width e height para as dimensões reais da imagem -->
+                <img src="img/hero-inicio.jpeg" alt="Energia sustentável em Moçambique" width="1920" height="1080">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>SolarGas Energy</h1>
+                <p>
+                    <span class="text-pt">Soluções Energéticas Limpas e Sustentáveis para Moçambique</span>
+                    <span class="text-en hidden">Clean and Sustainable Energy Solutions for Mozambique</span>
+                </p>
+                <a href="contacto.html" class="btn-primary">
+                    <span class="text-pt">Solicite um orçamento</span>
+                    <span class="text-en hidden">Request a quote</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Objectivos de Desenvolvimento Sustentável (ODS) -->
+        <section class="ods-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Contribuímos para os Objectivos de Desenvolvimento Sustentável</span>
+                    <span class="text-en hidden">We contribute to the Sustainable Development Goals</span>
+                </h2>
+
+                <div class="ods-grid">
+
+                    <!-- ODS 2 -->
+                    <div class="ods-card">
+                        <div class="ods-icon ods-2">
+                            <span class="ods-number">2</span>
+                            <div class="ods-symbols">
+                                <i class="fas fa-seedling" aria-hidden="true"></i>
+                                <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="ods-text">
+                            <p>
+                                <span class="text-pt">Fome Zero e Agricultura Sustentável</span>
+                                <span class="text-en hidden">Zero Hunger and Sustainable Agriculture</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ODS 7 -->
+                    <div class="ods-card">
+                        <div class="ods-icon ods-7">
+                            <span class="ods-number">7</span>
+                            <div class="ods-symbols">
+                                <i class="fas fa-sun" aria-hidden="true"></i>
+                                <i class="fas fa-bolt" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="ods-text">
+                            <p>
+                                <span class="text-pt">Energia Acessível e Limpa</span>
+                                <span class="text-en hidden">Affordable and Clean Energy</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ODS 8 -->
+                    <div class="ods-card">
+                        <div class="ods-icon ods-8">
+                            <span class="ods-number">8</span>
+                            <div class="ods-symbols">
+                                <i class="fas fa-briefcase" aria-hidden="true"></i>
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="ods-text">
+                            <p>
+                                <span class="text-pt">Trabalho Decente e Crescimento Económico</span>
+                                <span class="text-en hidden">Decent Work and Economic Growth</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ODS 12 -->
+                    <div class="ods-card">
+                        <div class="ods-icon ods-12">
+                            <span class="ods-number">12</span>
+                            <div class="ods-symbols">
+                                <i class="fas fa-recycle" aria-hidden="true"></i>
+                                <i class="fas fa-leaf" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="ods-text">
+                            <p>
+                                <span class="text-pt">Consumo e Produção Responsáveis</span>
+                                <span class="text-en hidden">Responsible Consumption and Production</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ODS 13 -->
+                    <div class="ods-card">
+                        <div class="ods-icon ods-13">
+                            <span class="ods-number">13</span>
+                            <div class="ods-symbols">
+                                <i class="fas fa-globe-africa" aria-hidden="true"></i>
+                                <i class="fas fa-temperature-high" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="ods-text">
+                            <p>
+                                <span class="text-pt">Acção contra a Mudança Global do Clima</span>
+                                <span class="text-en hidden">Climate Action</span>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Nossa referência + Quem somos -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Nossa Referência</span>
+                    <span class="text-en hidden">Our Reference</span>
+                </h2>
+
+                <div class="reference-cards">
+
+                    <!-- Cartão 1: Kit BioPower -->
+                    <div class="reference-card">
+                        <div class="reference-image">
+                            <img src="img/referencia01.jpeg" alt="Kit Biodigestor BioPower" width="400" height="200" loading="lazy">
+                        </div>
+                        <div class="reference-content">
+                            <h3>Kit BioPower</h3>
+                            <p>
+                                <span class="text-pt">Apoiamos famílias e agricultores, periurbanos e rurais, a transformar resíduos animais e agrícolas em energia limpa, biogás sustentável e biofertilizante rico em nutrientes.</span>
+                                <span class="text-en hidden">We support families and farmers, peri-urban and rural, to transform animal and agricultural waste into clean energy, sustainable biogas and nutrient-rich biofertilizer.</span>
+                            </p>
+                            <p>
+                                <span class="text-pt">Com os biodigestores BioPower, promovemos acesso à energia em comunidades sem eletricidade, tornamos a agricultura mais sustentável e ajudamos a cuidar do planeta, reduzindo o consumo de lenha e aproveitando os resíduos que antes eram desperdiçados para gerar energia.</span>
+                                <span class="text-en hidden">With BioPower biodigesters, we promote access to energy in communities without electricity, make agriculture more sustainable and help take care of the planet by reducing wood consumption and taking advantage of waste that was previously wasted to generate energy.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cartão 2: Acessórios para biogás -->
+                    <div class="reference-card">
+                        <div class="reference-image">
+                            <img src="img/referencia02.jpeg" alt="Acessórios para biogás" width="400" height="200" loading="lazy">
+                        </div>
+                        <div class="reference-content">
+                            <h3>
+                                <span class="text-pt">Acessórios para Biogás</span>
+                                <span class="text-en hidden">Biogas Accessories</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Maximize a eficiência da sua casa ou empresa e poupe mais com os acessórios da BioPower, concebidos para se integrarem perfeitamente no biogás produzido pelo seu biodigestor.</span>
+                                <span class="text-en hidden">Maximize the efficiency of your home or business and save more with BioPower accessories, designed to integrate perfectly with the biogas produced by your biodigester.</span>
+                            </p>
+                            <p>
+                                <span class="text-pt">Saiba mais sobre os nossos fogões, queimadores, lâmpadas de aquecimento, geradores e muito mais.</span>
+                                <span class="text-en hidden">Learn more about our stoves, burners, heating lamps, generators and more.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Cartão 3: Programas de impacto -->
+                    <div class="reference-card">
+                        <div class="reference-image">
+                            <img src="img/referencia03.jpg" alt="Programas de impacto" width="400" height="200" loading="lazy">
+                        </div>
+                        <div class="reference-content">
+                            <h3>
+                                <span class="text-pt">Programas de Impacto</span>
+                                <span class="text-en hidden">Impact Programs</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">A BioPower da SolarGas Energy promove um futuro de pecuária e agricultura regenerativa através de parcerias com empresas, governos e instituições empenhadas no combate às alterações climáticas.</span>
+                                <span class="text-en hidden">BioPower from SolarGas Energy promotes a future of regenerative livestock and agriculture through partnerships with companies, governments and institutions committed to combating climate change.</span>
+                            </p>
+                            <p>
+                                <span class="text-pt">Apoiamos o desenvolvimento do acesso a energia limpa através de projectos de investimento na redução das emissões de carbono.</span>
+                                <span class="text-en hidden">We support the development of access to clean energy through investment projects to reduce carbon emissions.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Quem somos -->
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="section-title about-title">
+                            <span class="text-pt">Quem somos?</span>
+                            <span class="text-en hidden">Who We Are</span>
+                        </h3>
+
+                        <div class="mission-vision-values">
+
+                            <div class="mission">
+                                <h4>
+                                    <i class="fas fa-globe" aria-hidden="true"></i>
+                                    <span class="text-pt">Missão</span>
+                                    <span class="text-en hidden">Mission</span>
+                                </h4>
+                                <p>
+                                    <span class="text-pt">Democratizar o acesso à energia limpa nas zonas rurais e periurbanas. Transformamos resíduos orgânicos em biogás e biofertilizante, gerando autonomia energética e oportunidades económicas no campo.</span>
+                                    <span class="text-en hidden">Democratize access to clean energy in rural and peri-urban areas. We transform organic waste into biogas and biofertilizer, generating energy autonomy and economic opportunities in the countryside.</span>
+                                </p>
+                            </div>
+
+                            <div class="vision">
+                                <h4>
+                                    <i class="fas fa-leaf" aria-hidden="true"></i>
+                                    <span class="text-pt">Visão</span>
+                                    <span class="text-en hidden">Vision</span>
+                                </h4>
+                                <p>
+                                    <span class="text-pt">Ser referência em soluções integradas de bioenergia sustentável. Queremos comunidades rurais mais produtivas, independentes e ambientalmente resilientes.</span>
+                                    <span class="text-en hidden">To be a reference in integrated sustainable bioenergy solutions. We want more productive, independent and environmentally resilient rural communities.</span>
+                                </p>
+                            </div>
+
+                            <div class="values">
+                                <h4>
+                                    <i class="fas fa-handshake" aria-hidden="true"></i>
+                                    <span class="text-pt">Valores</span>
+                                    <span class="text-en hidden">Values</span>
+                                </h4>
+                                <ul class="values-list">
+                                    <li>
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span class="text-pt">Sustentabilidade</span>
+                                        <span class="text-en hidden">Sustainability</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span class="text-pt">Impacto Social</span>
+                                        <span class="text-en hidden">Social Impact</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span class="text-pt">Inovação Acessível</span>
+                                        <span class="text-en hidden">Accessible Innovation</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span class="text-pt">Autonomia</span>
+                                        <span class="text-en hidden">Autonomy</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="about-images-grid">
+                        <div class="image-card">
+                            <img src="img/energia-solar.jpeg" alt="Energia solar" width="300" height="200" loading="lazy">
+                            <span class="text-pt">Energia Solar</span>
+                            <span class="text-en hidden">Solar Energy</span>
+                        </div>
+                        <div class="image-card">
+                            <img src="img/biofertilizante.jpeg" alt="Biofertilizante" width="300" height="200" loading="lazy">
+                            <span class="text-pt">Biofertilizante</span>
+                            <span class="text-en hidden">Biofertilizer</span>
+                        </div>
+                        <div class="image-card">
+                            <img src="img/biogas.jpeg" alt="Biodigestor" width="300" height="200" loading="lazy">
+                            <span class="text-pt">Biodigestor</span>
+                            <span class="text-en hidden">Biodigester</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estatísticas -->
+        <section class="estatisticas">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Estatísticas da SolarGas Energy</span>
+                    <span class="text-en hidden">SolarGas Energy Statistics</span>
+                </h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-number">+50</div>
+                        <div class="stat-label">
+                            <span class="text-pt">kits biodigestores BioPower instalados</span>
+                            <span class="text-en hidden">BioPower biodigester kits installed</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">+550</div>
+                        <div class="stat-label">
+                            <span class="text-pt">Pessoas produzindo e usando biogás</span>
+                            <span class="text-en hidden">People producing and using biogas</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">
+                            <span class="text-pt">+80 mil</span>
+                            <span class="text-en hidden">+80 thousand</span>
+                        </div>
+                        <div class="stat-label">
+                            <span class="text-pt">m³ de biogás produzido/ano</span>
+                            <span class="text-en hidden">m³ of biogas produced/year</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">
+                            <span class="text-pt">+70 mil</span>
+                            <span class="text-en hidden">+70 thousand</span>
+                        </div>
+                        <div class="stat-label">
+                            <span class="text-pt">m³ de biofertilizante produzido/ano</span>
+                            <span class="text-en hidden">m³ of biofertilizer produced/year</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">+732</div>
+                        <div class="stat-label">
+                            <span class="text-pt">Toneladas de lixo orgânico tratado/ano</span>
+                            <span class="text-en hidden">Tonnes of organic waste treated/year</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-number">+1000</div>
+                        <div class="stat-label">
+                            <span class="text-pt">Fogões melhorados de baixo consumo vendidos</span>
+                            <span class="text-en hidden">Improved low-consumption stoves sold</span>
+                        </div>
+                    </div>
+
+                    <!-- ATENÇÃO: o original dizia "+2 províncias" mas listava três (Maputo, Gaza, Inhambane). Confirmar o número. -->
+                    <div class="stat-card">
+                        <div class="stat-number">+3</div>
+                        <div class="stat-label">
+                            <span class="text-pt">Províncias alcançadas (Maputo, Gaza, Inhambane)</span>
+                            <span class="text-en hidden">Provinces reached (Maputo, Gaza, Inhambane)</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Contacto</span>
+                    <span class="text-en hidden">Contact</span>
+                </h2>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>
+                            <span class="text-pt">Estamos prontos para levar energia limpa até si.</span>
+                            <span class="text-en hidden">We are ready to bring clean energy to you.</span>
+                        </h3>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <p>Av. Samora Machel, n.º 262, Matola - Malhampsene</p>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                <p>
+                                    <span class="text-pt">Telemóvel:</span>
+                                    <span class="text-en hidden">Mobile:</span>
+                                    <a href="tel:+258868324553">+258 868 324 553</a>
+                                </p>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <p><a href="https://wa.me/258857530213" target="_blank" rel="noopener noreferrer">+258 857 530 213</a></p>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <p><a href="mailto:Info@solargas-e.com">Info@solargas-e.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-image">
+                        <div class="image-card">
+                            <i class="fas fa-map-marked-alt contact-map-icon" aria-hidden="true"></i>
+                            <span class="text-pt">Nossa Localização</span>
+                            <span class="text-en hidden">Our Location</span>
+                            <a href="https://maps.google.com/?q=Av.+Samora+Machel,+262,+Matola" target="_blank" rel="noopener noreferrer" class="btn-primary btn-directions">
+                                <i class="fas fa-directions" aria-hidden="true"></i>
+                                <span class="text-pt">Clique para ver a localização!</span>
+                                <span class="text-en hidden">Click to view the location!</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+
+                <div class="footer-info">
+                    <div class="logo-container">
+                        <img src="img/logo.png" alt="SolarGas Energy">
+                    </div>
+                    <p>
+                        <span class="text-pt">Energia limpa e sustentável</span>
+                        <span class="text-en hidden">Clean and sustainable energy</span>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>
+                        <span class="text-pt">Links Rápidos</span>
+                        <span class="text-en hidden">Quick Links</span>
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="inicio.html">
+                                <span class="text-pt">Início</span>
+                                <span class="text-en hidden">Home</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="sobre.html">
+                                <span class="text-pt">Sobre</span>
+                                <span class="text-en hidden">About us</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="produtos.html">
+                                <span class="text-pt">Produtos</span>
+                                <span class="text-en hidden">Products</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="serviços.html">
+                                <span class="text-pt">Serviços</span>
+                                <span class="text-en hidden">Services</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="projectos.html">
+                                <span class="text-pt">Projectos</span>
+                                <span class="text-en hidden">Projects</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contacto.html">
+                                <span class="text-pt">Contacto</span>
+                                <span class="text-en hidden">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h3>
+                        <span class="text-pt">Redes Sociais</span>
+                        <span class="text-en hidden">Social Media</span>
+                    </h3>
+                    <div class="social-icons">
+                        <!-- TODO: colocar o link real do Facebook (ou remover este ícone) -->
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/solargas_energy" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/company/solargas-energy-lda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    <span class="text-pt">&copy; 2026 SolarGas Energy. Todos os direitos reservados.</span>
+                    <span class="text-en hidden">&copy; 2026 SolarGas Energy. All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/258857530213" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>

@@ -2,1739 +2,613 @@
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-    <title>Projectos - SolarGas Energy</title>
-    
-    <!-- Fonts e ícones -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- CSS Principal -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projectos | SolarGas Energy</title>
+    <meta name="description" content="Projectos de biogás, reservatórios de água e programas de impacto da SolarGas Energy: soluções personalizadas para famílias, produtores rurais e empresas em Moçambique.">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+    <!-- Ícones (Font Awesome) - deve vir antes do teu CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    
-    <!-- CSS específico para projetos -->
-    <style>
-        /* ========== VARIÁVEIS ========== */
-        :root {
-            --text-justified: justify;
-            --text-justified-hyphens: auto;
-        }
-
-        .logo-container {
-            max-width: 600px;
-            height: auto;
-        }
-
-        .logo-container img {
-            width: 100%;
-            height: auto;
-            max-height: 80px;
-            object-fit: contain;
-        }
-
-        /* ========== HERO DA PÁGINA ========== */
-        .page-hero {
-            min-height: 100vh;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: var(--white);
-            overflow: hidden;
-            margin: 0;
-            padding: 0;
-        }
-
-        .page-hero .hero-background {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 1;
-        }
-
-        .page-hero .hero-background img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center;
-        }
-
-        .page-hero .hero-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.6);
-            z-index: 2;
-        }
-
-        .page-hero .hero-content {
-            position: relative;
-            z-index: 3;
-            max-width: 800px;
-            padding: 0 20px;
-        }
-
-        .page-hero h1 {
-            font-size: clamp(2.5rem, 5vw, 3.5rem);
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
-        }
-
-        .page-hero p {
-            font-size: 1.2rem;
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
-        }
-
-        /* ========== INTRO SECTION ========== */
-        .projects-intro {
-            max-width: 1000px;
-            margin: 4rem auto;
-            padding: 3rem;
-            background: linear-gradient(135deg, #ffffff, var(--light-color));
-            border-radius: 20px;
-            box-shadow: var(--shadow);
-            border: 1px solid rgba(46,125,50,0.1);
-        }
-
-        .projects-intro h2 {
-            color: var(--primary-color);
-            font-size: 2.2rem;
-            margin-bottom: 1.5rem;
-            position: relative;
-            padding-bottom: 1rem;
-            text-align: center;
-        }
-
-        .projects-intro h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: var(--secondary-color);
-            border-radius: 2px;
-        }
-
-        .projects-intro p {
-            font-size: 1.1rem;
-            color: var(--text-color);
-            line-height: 1.8;
-            text-align: justify;
-            hyphens: auto;
-            margin-bottom: 1.5rem;
-        }
-
-        /* ========== PROJECTO EM DESTAQUE ========== */
-        .featured-project {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            background: var(--white);
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: var(--shadow-lg);
-            margin: 4rem 0;
-            position: relative;
-            border: 1px solid rgba(46,125,50,0.2);
-        }
-
-        .featured-project::before {
-            content: 'PROJECTO EM DESTAQUE';
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: var(--secondary-color);
-            color: var(--dark-color);
-            padding: 0.5rem 1.5rem;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            z-index: 10;
-            letter-spacing: 1px;
-            box-shadow: var(--shadow);
-        }
-
-        .featured-image {
-            height: 100%;
-            min-height: 500px;
-            overflow: hidden;
-            position: relative;
-        }
-
-        .featured-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.7s;
-        }
-
-        .featured-project:hover .featured-image img {
-            transform: scale(1.1);
-        }
-
-        .featured-content {
-            padding: 3rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .featured-content h2 {
-            font-size: 2.2rem;
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            position: relative;
-            padding-bottom: 1rem;
-        }
-
-        .featured-content h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 80px;
-            height: 4px;
-            background: var(--secondary-color);
-            border-radius: 2px;
-        }
-
-        .featured-content p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin-bottom: 2rem;
-            text-align: justify;
-            hyphens: auto;
-        }
-
-        .project-meta {
-            display: flex;
-            gap: 2rem;
-            margin-bottom: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .project-meta-item {
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-            background: var(--light-color);
-            padding: 0.8rem 1.5rem;
-            border-radius: 50px;
-        }
-
-        .project-meta-item i {
-            color: var(--secondary-color);
-            font-size: 1.2rem;
-        }
-
-        .project-meta-item span {
-            font-weight: 500;
-        }
-
-        /* ========== SEÇÃO DE TÍTULOS ========== */
-        .section-title {
-            text-align: center;
-            font-size: 2.2rem;
-            color: var(--primary-color);
-            margin: 4rem 0 2rem;
-            position: relative;
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 4px;
-            background: var(--secondary-color);
-            margin: 1rem auto;
-            border-radius: 2px;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            font-size: 1.2rem;
-            color: var(--text-light);
-            max-width: 700px;
-            margin: 0 auto 3rem;
-            line-height: 1.6;
-        }
-
-        /* ========== GRID DE PROJETOS ========== */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .project-card {
-            background: var(--white);
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            transition: all 0.3s ease;
-            border: 1px solid rgba(0,0,0,0.05);
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .project-card:hover {
-            transform: translateY(-10px);
-            box-shadow: var(--shadow-lg);
-            border-color: var(--primary-color);
-        }
-
-        .project-card-image {
-            height: 220px;
-            overflow: hidden;
-            position: relative;
-        }
-
-        .project-card-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s;
-        }
-
-        .project-card:hover .project-card-image img {
-            transform: scale(1.1);
-        }
-
-        .project-card-category {
-            position: absolute;
-            top: 1rem;
-            left: 1rem;
-            background: var(--secondary-color);
-            color: var(--dark-color);
-            padding: 0.3rem 1rem;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.8rem;
-            z-index: 2;
-        }
-
-        .project-card-content {
-            padding: 1.8rem;
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .project-card-content h3 {
-            font-size: 1.4rem;
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            line-height: 1.4;
-        }
-
-        .project-card-content p {
-            color: var(--text-color);
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-            text-align: justify;
-            hyphens: auto;
-            flex-grow: 1;
-        }
-
-        .project-card-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: auto;
-            padding-top: 1rem;
-            border-top: 1px solid var(--gray-color);
-        }
-
-        .project-location {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--text-light);
-            font-size: 0.9rem;
-        }
-
-        .project-location i {
-            color: var(--secondary-color);
-        }
-
-        .project-link {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: gap 0.3s;
-        }
-
-        .project-link:hover {
-            gap: 1rem;
-            color: var(--primary-dark);
-        }
-
-        /* ========== RESERVATÓRIOS DE ÁGUA ========== */
-        .water-tanks-section {
-            background: linear-gradient(135deg, #1B5E20, #2E7D32);
-            color: var(--white);
-            padding: 5rem 0;
-            margin: 4rem 0;
-            position: relative;
-            overflow: hidden;
-            border-radius: 30px;
-        }
-
-        .water-tanks-section::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 50%);
-            animation: rotate 30s linear infinite;
-        }
-
-        @keyframes rotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .water-tanks-header {
-            text-align: center;
-            margin-bottom: 3rem;
-            position: relative;
-            z-index: 2;
-        }
-
-        .water-tanks-header h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .water-tanks-header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            max-width: 700px;
-            margin: 0 auto;
-            line-height: 1.8;
-            text-align: center;
-        }
-
-        .tanks-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
-            position: relative;
-            z-index: 2;
-        }
-
-        .tank-card {
-            background: rgba(255,255,255,0.1);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255,255,255,0.2);
-            border-radius: 20px;
-            overflow: hidden;
-            transition: all 0.3s ease;
-        }
-
-        .tank-card:hover {
-            transform: translateY(-10px);
-            background: rgba(255,255,255,0.2);
-            border-color: var(--secondary-color);
-        }
-
-        .tank-image {
-            height: 180px;
-            overflow: hidden;
-        }
-
-        .tank-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s;
-        }
-
-        .tank-card:hover .tank-image img {
-            transform: scale(1.1);
-        }
-
-        .tank-info {
-            padding: 1.5rem;
-            text-align: center;
-        }
-
-        .tank-info h4 {
-            font-size: 1.3rem;
-            margin-bottom: 0.8rem;
-            word-spacing: normal;
-            letter-spacing: normal;
-        }
-
-        .tank-info p {
-            font-size: 0.95rem;
-            opacity: 0.9;
-            margin-bottom: 1rem;
-            line-height: 1.6;
-            text-align: justify;
-            word-spacing: normal;
-            letter-spacing: normal;
-            word-break: break-word;
-            overflow-wrap: break-word;
-        }
-
-        .tank-capacity {
-            display: inline-block;
-            padding: 0.3rem 1rem;
-            background: var(--secondary-color);
-            color: var(--dark-color);
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-align: center;
-            word-spacing: normal;
-            letter-spacing: normal;
-        }
-
-        /* ========== PROGRAMAS DE IMPACTO ========== */
-        .impact-programs {
-            padding: 5rem 0;
-        }
-
-        .impact-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .impact-card {
-            background: var(--white);
-            padding: 2.5rem 2rem;
-            border-radius: 20px;
-            box-shadow: var(--shadow);
-            text-align: center;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(0,0,0,0.05);
-        }
-
-        .impact-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-        }
-
-        .impact-card:hover {
-            transform: translateY(-10px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        .impact-icon {
-            width: 90px;
-            height: 90px;
-            background: var(--primary-color);
-            color: var(--white);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.5rem;
-            margin: 0 auto 1.5rem;
-            transition: all 0.5s ease;
-        }
-
-        .impact-card:hover .impact-icon {
-            background: var(--secondary-color);
-            transform: rotate(360deg);
-        }
-
-        .impact-card h3 {
-            color: var(--primary-color);
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .impact-card p {
-            color: var(--text-color);
-            line-height: 1.7;
-            margin-bottom: 1.5rem;
-            text-align: justify;
-        }
-
-        .impact-stats {
-            margin-top: 1.5rem;
-            padding: 1.2rem;
-            background: rgba(46,125,50,0.1);
-            border-radius: 12px;
-        }
-
-        .impact-stats .stat {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: var(--primary-color);
-            line-height: 1.2;
-        }
-
-        .impact-stats .stat-label {
-            font-size: 0.9rem;
-            color: var(--text-light);
-        }
-
-        /* ========== DEPOIMENTOS ========== */
-        .testimonials-section {
-            padding: 5rem 0;
-            background: var(--light-color);
-        }
-
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .testimonial-card {
-            background: var(--white);
-            padding: 2.5rem 2rem;
-            border-radius: 20px;
-            box-shadow: var(--shadow);
-            position: relative;
-        }
-
-        .testimonial-card::before {
-            content: '"';
-            position: absolute;
-            top: -10px;
-            left: 20px;
-            font-size: 5rem;
-            color: var(--primary-color);
-            opacity: 0.2;
-            font-family: serif;
-        }
-
-        .testimonial-text {
-            font-style: italic;
-            margin-bottom: 2rem;
-            line-height: 1.8;
-            text-align: justify;
-            position: relative;
-            z-index: 1;
-        }
-
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .testimonial-author img {
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .author-info h4 {
-            color: var(--primary-color);
-            font-size: 1.1rem;
-            margin-bottom: 0.2rem;
-        }
-
-        .author-info p {
-            color: var(--text-light);
-            font-size: 0.9rem;
-        }
-
-        /* ========== CTA SECTION ========== */
-        .cta-section {
-            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
-            color: var(--white);
-            padding: 5rem 0;
-            margin: 4rem 0;
-            text-align: center;
-            border-radius: 30px;
-        }
-
-        .cta-section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .cta-section p {
-            font-size: 1.2rem;
-            margin-bottom: 2.5rem;
-            opacity: 0.95;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.8;
-            text-align: center;
-        }
-
-        .cta-section .btn-primary {
-            background: var(--white);
-            color: var(--primary-color);
-            font-size: 1.2rem;
-            padding: 1.2rem 3.5rem;
-            border: none;
-        }
-
-        .cta-section .btn-primary:hover {
-            background: var(--secondary-color);
-            color: var(--dark-color);
-            transform: translateY(-3px);
-        }
-
-        /* ========== MENU DROPDOWN ========== */
-        .nav-menu li {
-            position: relative;
-        }
-
-        .nav-menu .dropdown {
-            position: relative;
-        }
-
-        .nav-menu .dropdown-menu {
-            position: absolute;
-            top: 100%;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--white);
-            min-width: 220px;
-            box-shadow: var(--shadow-lg);
-            border-radius: 12px;
-            padding: 0.8rem 0;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            z-index: 1000;
-            border: 1px solid rgba(0,0,0,0.05);
-            margin-top: 10px;
-        }
-
-        .nav-menu .dropdown-menu::before {
-            content: '';
-            position: absolute;
-            top: -8px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 0;
-            height: 0;
-            border-left: 8px solid transparent;
-            border-right: 8px solid transparent;
-            border-bottom: 8px solid var(--white);
-        }
-
-        .nav-menu .dropdown:hover .dropdown-menu {
-            opacity: 1;
-            visibility: visible;
-            margin-top: 0;
-        }
-
-        .nav-menu .dropdown-menu li {
-            margin: 0;
-            width: 100%;
-        }
-
-        .nav-menu .dropdown-menu a {
-            padding: 0.8rem 1.5rem;
-            display: block;
-            text-align: left;
-            font-size: 0.9rem;
-            text-transform: none;
-            color: var(--text-color);
-            transition: var(--transition);
-        }
-
-        .nav-menu .dropdown-menu a:hover {
-            background: var(--light-color);
-            color: var(--primary-color);
-            padding-left: 2rem;
-        }
-
-        .nav-menu .dropdown-menu a::after {
-            display: none;
-        }
-
-        .nav-menu .dropdown > a {
-            display: flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .nav-menu .dropdown > a i {
-            font-size: 0.8rem;
-            transition: transform 0.3s;
-        }
-
-        .nav-menu .dropdown:hover > a i {
-            transform: rotate(180deg);
-        }
-
-        /* ========== CORREÇÕES DE ESPAÇAMENTO E JUSTIFICAÇÃO ========== */
-        
-        /* Garantir justificação em todos os textos principais */
-        p, .project-card-content p, .featured-content p, .projects-intro p,
-        .impact-card p, .testimonial-text, .section-subtitle {
-            text-align: justify !important;
-            hyphens: auto !important;
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-        }
-        
-        /* Corrigir espaçamento excessivo entre palavras */
-        body, p, h1, h2, h3, h4, h5, h6, span, div, li, a {
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-            -webkit-font-smoothing: antialiased;
-        }
-        
-        /* Ajustar line-height para melhor legibilidade */
-        p, .project-card-content p, .featured-content p,
-        .projects-intro p, .impact-card p {
-            line-height: 1.7 !important;
-            margin-bottom: 1rem;
-        }
-        
-        /* Corrigir espaçamento específico em cards de projetos */
-        .project-card-content p {
-            word-break: break-word;
-            overflow-wrap: break-word;
-        }
-        
-        /* Garantir que títulos mantenham espaçamento adequado */
-        h1, h2, h3, h4, .section-title, .featured-content h2 {
-            word-spacing: normal !important;
-            letter-spacing: -0.3px !important;
-        }
-        
-        /* Ajuste para o texto do hero */
-        .hero-content p, .page-hero p {
-            text-align: center !important;
-        }
-        
-        /* Manter títulos centralizados */
-        .section-title, .projects-intro h2, .water-tanks-header h2,
-        .impact-programs .section-title {
-            text-align: center !important;
-        }
-        
-        /* Ajuste para textos que devem ficar centralizados */
-        .cta-section p, .section-subtitle, .water-tanks-header p {
-            text-align: center !important;
-        }
-        
-        /* Corrigir espaçamento em listas */
-        ul, ol {
-            word-spacing: normal !important;
-        }
-        
-        li {
-            text-align: left !important;
-        }
-        
-        /* Corrigir espaçamento específico dos reservatórios */
-        .tank-info p {
-            text-align: justify !important;
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-            line-height: 1.6 !important;
-            margin-bottom: 1rem !important;
-            word-break: break-word !important;
-            overflow-wrap: break-word !important;
-        }
-        
-        .tank-info h4 {
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-            margin-bottom: 0.8rem !important;
-        }
-        
-        .tank-capacity {
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-            display: inline-block;
-            text-align: center !important;
-        }
-        
-        .water-tanks-section p,
-        .water-tanks-section span {
-            word-spacing: normal !important;
-            letter-spacing: normal !important;
-        }
-
-        /* ========== RESPONSIVIDADE ========== */
-        @media (max-width: 1024px) {
-            .projects-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            .impact-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            .testimonials-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            .tanks-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 992px) {
-            .featured-project {
-                grid-template-columns: 1fr;
-            }
-            
-            .featured-image {
-                min-height: 350px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .impact-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .testimonials-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .tanks-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .project-meta {
-                flex-direction: column;
-                gap: 1rem;
-            }
-            
-            .project-meta-item {
-                width: 100%;
-            }
-            
-            .featured-content h2 {
-                font-size: 1.8rem;
-            }
-            
-            .section-title {
-                font-size: 1.8rem;
-            }
-            
-            .water-tanks-header h2 {
-                font-size: 2rem;
-            }
-            
-            .page-hero {
-                min-height: 40vh;
-            }
-            
-            .nav-menu .dropdown-menu {
-                position: static;
-                opacity: 1;
-                visibility: visible;
-                box-shadow: none;
-                padding: 0;
-                margin: 0;
-                min-width: 100%;
-                transform: none;
-                display: none;
-            }
-            
-            .nav-menu .dropdown-menu::before {
-                display: none;
-            }
-            
-            .nav-menu .dropdown.active .dropdown-menu {
-                display: block;
-            }
-            
-            .nav-menu .dropdown > a i {
-                margin-left: auto;
-            }
-            
-            .nav-menu .dropdown > a {
-                display: flex !important;
-                align-items: center !important;
-                justify-content: center !important;
-                gap: 0.5rem;
-                width: 100%;
-                text-align: center;
-            }
-            
-            .nav-menu .dropdown-menu a {
-                justify-content: center !important;
-                text-align: center !important;
-                padding: 0.8rem !important;
-            }
-            
-            .nav-menu a {
-                text-align: center !important;
-                justify-content: center !important;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .featured-image {
-                min-height: 250px;
-            }
-            
-            .featured-content {
-                padding: 1.5rem;
-            }
-            
-            .project-card-image {
-                height: 200px;
-            }
-            
-            .tank-image {
-                height: 150px;
-            }
-            
-            .impact-icon {
-                width: 70px;
-                height: 70px;
-                font-size: 2rem;
-            }
-            
-            .cta-section h2 {
-                font-size: 1.8rem;
-            }
-            
-            .cta-section p {
-                font-size: 1rem;
-            }
-            
-            .page-hero h1 {
-                font-size: 2rem;
-            }
-        }
-    </style>
 </head>
 <body>
-    <!-- Top Bar -->
-    <div class="top-bar">
-        <div class="container">
-            <div class="top-bar-content">
-                <div class="contact-info-top">
-                    <i class="fas fa-clock"></i>
-                    <span class="text-pt">Seg-Sex: 08:00-17:00 | Sáb/Dom/Feriados: Fechado</span>
-                    <span class="text-en" style="display: none;">Mon-Fri: 08:00-17:00 | Sat/Sun/Holidays: Closed</span>
-                </div>
-                <div class="language-selector">
-                    <a href="#" class="lang-btn active" data-lang="pt">PT</a>
-                    <a href="#" class="lang-btn" data-lang="en">ENG</a>
-                </div>
-            </div>
-        </div>
-    </div>
 
-    <!-- Header -->
-    <header class="header">
-        <nav class="navbar container">
-            <div class="logo-container">
-                <a href="index.html">
-                    <img src="./img/Logo.png" alt="Solar Gás Energy" onerror="this.src='https://via.placeholder.com/150x60/2E7D32/ffffff?text=Solar+Gas'">
-                </a>
-            </div>
-            
-            <ul class="nav-menu">
-                <li><a href="index.html" data-pt="Home" data-en="Home">Home</a></li>
-                <li><a href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a></li>
-                <li><a href="produtos.html" data-pt="Productos" data-en="Products">Productos</a></li>
-                
-                <!-- DROPDOWN DE SERVIÇOS -->
-<li class="dropdown">
-    <a href="javascript:void(0);" class="dropdown-toggle">
-        <span class="text-pt">Serviços</span>
-        <span class="text-en" style="display: none;">Services</span>
-        <i class="fas fa-chevron-down"></i>
-    </a>
-    <ul class="dropdown-menu">
-        <li>
-            <a href="servicos.html">
-                <i class="fas fa-cogs"></i>
-                <span class="text-pt">Serviços</span>
-                <span class="text-en" style="display: none;">Services</span>
+    <!-- Cabeçalho (barra superior + idioma + menu) -->
+    <header>
+
+        <!-- Barra superior -->
+        <div class="top-bar">
+            <i class="fas fa-clock" aria-hidden="true"></i>
+            <span class="text-pt">Seg-Sex: 08:00-17:00 | Sáb/Dom/Feriados: Fechado</span>
+            <span class="text-en hidden">Mon-Fri: 08:00-17:00 | Sat/Sun/Holidays: Closed</span>
+        </div>
+
+        <!-- Seletor de idioma -->
+        <div class="language-selector">
+            <button type="button" class="lang-btn active" data-lang="pt" aria-label="Português">PT</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-label="English">ENG</button>
+        </div>
+
+        <!-- Logótipo + menu -->
+        <div class="container header-content">
+            <a href="inicio.html" class="logo">
+                <img src="img/logo.png" alt="Logotipo da SolarGas Energy">
+                <span>SolarGas Energy</span>
             </a>
-        </li>
-        <li>
-            <a href="serviços-extra.html">
-                <i class="fas fa-water"></i>
-                <span class="text-pt">Serviços Extras</span>
-                <span class="text-en" style="display: none;">Extra Services</span>
-            </a>
-        </li>
-    </ul>
-</li>
-                
-                <!-- DROPDOWN DE PROJECTOS -->
-                <li class="dropdown">
-                    <a href="javascript:void(0);" class="dropdown-toggle">
-                        <span class="text-pt">Projectos</span>
-                        <span class="text-en" style="display: none;">Projects</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </a>
-                    <ul class="dropdown-menu">
-                        <li>
-                            <a href="projectos.html">
-                                <i class="fas fa-clipboard-list"></i>
-                                <span class="text-pt">Nossos Projectos</span>
-                                <span class="text-en" style="display: none;">Our Projects</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="galeria-projecto.html">
-                                <i class="fas fa-images"></i>
-                                <span class="text-pt">Galeria Projectos</span>
-                                <span class="text-en" style="display: none;">Projects Gallery</span>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                
-                <li><a href="contacto.html" data-pt="Contacto" data-en="Contact">Contacto</a></li>
-            </ul>
-            
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </nav>
+
+            <nav aria-label="Menu principal">
+                <ul class="lista" id="menu-principal">
+                    <li>
+                        <a href="inicio.html">
+                            <span class="text-pt">Início</span>
+                            <span class="text-en hidden">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">
+                            <span class="text-pt">Sobre</span>
+                            <span class="text-en hidden">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html">
+                            <span class="text-pt">Produtos</span>
+                            <span class="text-en hidden">Products</span>
+                        </a>
+                    </li>
+
+                    <!-- Dropdown de Serviços -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Serviços</span>
+                            <span class="text-en hidden">Services</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="serviços.html">
+                                    <i class="fas fa-cogs" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços</span>
+                                    <span class="text-en hidden">Services</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="serviços-extra.html">
+                                    <i class="fas fa-water" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços Extras</span>
+                                    <span class="text-en hidden">Extra Services</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown de Projectos (secção activa) -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle active" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Projectos</span>
+                            <span class="text-en hidden">Projects</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="projectos.html" aria-current="page">
+                                    <i class="fas fa-clipboard-list" aria-hidden="true"></i>
+                                    <span class="text-pt">Nossos Projectos</span>
+                                    <span class="text-en hidden">Our Projects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="galeria-projectos.html">
+                                    <i class="fas fa-images" aria-hidden="true"></i>
+                                    <span class="text-pt">Galeria Projectos</span>
+                                    <span class="text-en hidden">Projects Gallery</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            <span class="text-pt">Contacto</span>
+                            <span class="text-en hidden">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
     </header>
 
-    <!-- HERO DA PÁGINA DE PROJETOS -->
-    <section class="page-hero">
-        <div class="hero-background">
-            <img src="./img/hero-projectos.jpeg" alt="Projetos Solar Gás Energy" onerror="this.src='https://via.placeholder.com/1600x600/2E7D32/ffffff?text=Nossos+Projetos'">
-        </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1>
-                <span class="text-pt">Nossos Projectos</span>
-                <span class="text-en" style="display: none;">Our Projects</span>
-            </h1>
-            <p>
-                <span class="text-pt">Soluções personalizadas que transformam realidades</span>
-                <span class="text-en" style="display: none;">Customized solutions that transform realities</span>
-            </p>
-        </div>
-    </section>
+    <main>
 
-    <!-- INTRODUÇÃO - PROJETOS PERSONALIZADOS -->
-    <div class="container">
-        <div class="projects-intro">
-            <h2>
-                <span class="text-pt">Projectos Personalizados</span>
-                <span class="text-en" style="display: none;">Custom Projects</span>
-            </h2>
-            <p>
-                <span class="text-pt">Desenvolvemos projectos personalizados de energia sustentável, adaptados às necessidades específicas de cada cliente. Analisamos detalhadamente o consumo energético, o potencial de aproveitamento de resíduos e as condições locais para criar soluções eficientes, económicas e perfeitamente alinhadas com a realidade de famílias, produtores rurais e pequenas e médias empresas.</span>
-                <span class="text-en" style="display: none;">We develop customized sustainable energy projects, adapted to the specific needs of each client. We analyze in detail the energy consumption, the potential for waste utilization and local conditions to create efficient, economical solutions perfectly aligned with the reality of families, rural producers and small and medium enterprises.</span>
-            </p>
-        </div>
-    </div>
-
-    <!-- PROJECTO EM DESTAQUE -->
-    <div class="container">
-        <div class="featured-project">
-            <div class="featured-image">
-                <img src="./img/projecto-destaque.jpeg" alt="Projecto Comunitário" onerror="this.src='https://via.placeholder.com/800x600/2E7D32/ffffff?text=Projecto+Comunitário'">
+        <!-- Hero da página de projectos -->
+        <section class="page-hero">
+            <div class="hero-background">
+                <!-- Ajusta width e height para as dimensões reais da imagem -->
+                <img src="img/hero-projectos.jpeg" alt="Projectos da SolarGas Energy" width="1600" height="600">
             </div>
-            <div class="featured-content">
-                <h2>
-                    <span class="text-pt">Projecto em Comunidade Rural </span>
-                    <span class="text-en" style="display: none;">Project in a rural community</span>
-                </h2>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>
+                    <span class="text-pt">Nossos Projectos</span>
+                    <span class="text-en hidden">Our Projects</span>
+                </h1>
                 <p>
-                    <span class="text-pt">Implementação de mais de 40 kits biodigestores BioPower em comunidades rurais nas províncias de Maputo e Inhambane, beneficiando mais de 400 pessoas com acesso a biogás para cozinhar, iluminação e biofertilizante para agricultura familiar. O projeto resultou na redução de 45 toneladas de emissões de CO₂ por ano e na criação de uma horta comunitária que abastece a merenda escolar local.</span>
-                    <span class="text-en" style="display: none;">Implementation of over 40 BioPower biodigester kits in rural communities in the provinces of Maputo and Inhambane, benefiting more than 400 people with access to biogas for cooking, lighting, and biofertilizer for family farming. The project resulted in a reduction of 45 tons of CO₂ emissions per year and the creation of a community garden that supplies the local school lunch program.</span>
-                </p>
-                
-                <div class="project-meta">
-                    <div class="project-meta-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Maputo, Inhambane, Moçambique</span>
-                    </div>
-                    <div class="project-meta-item">
-                        <i class="fas fa-calendar-alt"></i>
-                        <span>2025</span>
-                    </div>
-                    <div class="project-meta-item">
-                        <i class="fas fa-users"></i>
-                        <span class="text-pt">400 pessoas</span>
-                        <span class="text-en" style="display: none;">400 people</span>
-                    </div>
-                </div>
-                
-                <a href="contacto.html" class="btn-primary" style="align-self: flex-start;">
-                    <span class="text-pt">Solicitar Projecto Similar</span>
-                    <span class="text-en" style="display: none;">Request Similar Project</span>
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- PROJECTOS REALIZADOS (GRID) -->
-    <div class="container">
-        <h2 class="section-title">
-            <span class="text-pt">Projectos Realizados</span>
-            <span class="text-en" style="display: none;">Completed Projects</span>
-        </h2>
-        <p class="section-subtitle">
-            <span class="text-pt">Conheça alguns dos nossos projectos que já estão fazendo a diferença em comunidades e propriedades rurais.</span>
-            <span class="text-en" style="display: none;">Learn about some of our projects that are already making a difference in communities and rural properties.</span>
-        </p>
-        
-        <div class="projects-grid">
-            <!-- Projeto 1: Biodigestor em Zona Rural -->
-            <div class="project-card">
-                <div class="project-card-image">
-                    <img src="./img/Biodigestor em zona rural.jpeg" alt="Biodigestor em Zona Rural" onerror="this.src='https://via.placeholder.com/400x300/1B5E20/ffffff?text=Biodigestor+Rural'">
-                    <span class="project-card-category">
-                        <span class="text-pt">Familiar</span>
-                        <span class="text-en" style="display: none;">Family</span>
-                    </span>
-                </div>
-                <div class="project-card-content">
-                    <h3>
-                        <span class="text-pt">Biodigestor em Zona Rural</span>
-                        <span class="text-en" style="display: none;">Biodigester in Rural Area</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">Instalação de Biodigestor BioPower em zona rural para fornecer biogás para uma família composta por 8 pessoas e biofertilizante para a horta que a família possui, reduzindo custos com gás de cozinha e carvão vegetal em 70%.</span>
-                        <span class="text-en" style="display: none;">Installation of a BioPower biodigester in a rural area to supply biogas to a family of 8 people and biofertilizer for their vegetable garden, reducing costs on cooking gas and charcoal by 70%.</span>
-                    </p>
-                    <div class="project-card-footer">
-                        <div class="project-location">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <a href="contacto.html" class="project-link">
-                            <span class="text-pt">Detalhes</span>
-                            <span class="text-en" style="display: none;">Details</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 2: Sistema de Biogás para criação de galinhas -->
-            <div class="project-card">
-                <div class="project-card-image">
-                    <img src="./img/Sistema biogás granja.jpeg" alt="Granja Avícola" onerror="this.src='https://via.placeholder.com/400x300/FFB300/ffffff?text=Granja+Avícola'">
-                    <span class="project-card-category">
-                        <span class="text-pt">Agroindústria</span>
-                        <span class="text-en" style="display: none;">Agribusiness</span>
-                    </span>
-                </div>
-                <div class="project-card-content">
-                    <h3>
-                        <span class="text-pt">Aproveitamento e reutilização do esterco de galinha em sistemas biogás</span>
-                        <span class="text-en" style="display: none;">Utilization and reuse of chicken manure in biogas systems</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">Projecto de aproveitamento de resíduos avícolas para geração de energia e produção de biofertilizante em granja de médio porte com 5.000 aves, gerando economia de 40% nos custos energéticos.</span>
-                        <span class="text-en" style="display: none;">Project for the use of poultry waste for energy generation and biofertilizer production in a medium-sized farm with 5,000 birds, generating 40% savings in energy costs.</span>
-                    </p>
-                    <div class="project-card-footer">
-                        <div class="project-location">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <a href="contacto.html" class="project-link">
-                            <span class="text-pt">Detalhes</span>
-                            <span class="text-en" style="display: none;">Details</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 3: Estufa Agrícola com Biogás -->
-            <div class="project-card">
-                <div class="project-card-image">
-                    <img src="./img/estufa.jpeg" alt="Estufa Agrícola" onerror="this.src='https://via.placeholder.com/400x300/4CAF50/ffffff?text=Estufa+Agrícola'">
-                    <span class="project-card-category">
-                        <span class="text-pt">Agricultura</span>
-                        <span class="text-en" style="display: none;">Agriculture</span>
-                    </span>
-                </div>
-                <div class="project-card-content">
-                    <h3>
-                        <span class="text-pt">Estufa Agrícola com Biofertilizante</span>
-                        <span class="text-en" style="display: none;">Agricultural Greenhouse with Biofertilizer</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">Implementação de sistema de aquecimento para estufa agrícola utilizando biogás, permitindo produção durante todo o ano e aumentando a produtividade em 60% para uma cooperativa de 25 famílias.</span>
-                        <span class="text-en" style="display: none;">Implementation of a heating system for an agricultural greenhouse using biogas, allowing year-round production and increasing productivity by 60% for a cooperative of 25 families.</span>
-                    </p>
-                    <div class="project-card-footer">
-                        <div class="project-location">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <a href="contacto.html" class="project-link">
-                            <span class="text-pt">Detalhes</span>
-                            <span class="text-en" style="display: none;">Details</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- RESERVATÓRIOS DE ÁGUA -->
-    <section class="water-tanks-section">
-        <div class="container">
-            <div class="water-tanks-header">
-                <h2>
-                    <span class="text-pt">Reservatórios de Água</span>
-                    <span class="text-en" style="display: none;"> Water Reservoirs</span>
-                </h2>
-                <p>
-                    <span class="text-pt">Dimensionamento e construção de reservatórios de água para diversas aplicabilidades, desde agricultura familiar até projectos de piscicultura e abastecimento comunitário.</span>
-                    <span class="text-en" style="display: none;">Sizing and construction of water reservoirs for various applications, from family farming to fish farming projects and community supply.</span>
+                    <span class="text-pt">Soluções personalizadas que transformam realidades</span>
+                    <span class="text-en hidden">Customized solutions that transform realities</span>
                 </p>
             </div>
-            
-            <div class="tanks-grid">
-                <div class="tank-card">
-                    <div class="tank-image">
-                        <img src="./img/reserva-01.jpeg" alt="Reservatório 1000L" onerror="this.src='https://via.placeholder.com/300x200/2196F3/ffffff?text=1000L'">
-                    </div>
-                    <div class="tank-info">
-                        <h4>Reservatório 1000m³</h4>
-                        <p>
-                            <span class="text-pt">Ideal para uso doméstico e pequenas hortas familiares, garantindo água durante todo o ano para até 5 famílias.</span>
-                            <span class="text-en" style="display: none;">Ideal for domestic use and small family gardens, guaranteeing water throughout the year for up to 5 families.</span>
-                        </p>
-                        <span class="tank-capacity">1000 m³</span>
-                    </div>
-                </div>
-                
-                <div class="tank-card">
-                    <div class="tank-image">
-                        <img src="./img/reserva-02.jpeg" alt="Reservatório 5000L" onerror="this.src='https://via.placeholder.com/300x200/1976D2/ffffff?text=5000L'">
-                    </div>
-                    <div class="tank-info">
-                        <h4>Reservatório 5000m³</h4>
-                        <p>
-                            <span class="text-pt">Para propriedades rurais e agricultura familiar, permitindo irrigação de até 2 hectares e criação de pequenos animais.</span>
-                            <span class="text-en" style="display: none;">For rural properties and family farming, allowing irrigation of up to 2 hectares and raising small animals.</span>
-                        </p>
-                        <span class="tank-capacity">5000 m³</span>
-                    </div>
-                </div>
-                
-                <div class="tank-card">
-                    <div class="tank-image">
-                        <img src="./img/reserva-3.jpeg" alt="Reservatório 10000L" onerror="this.src='https://via.placeholder.com/300x200/0D47A1/ffffff?text=10000L'">
-                    </div>
-                    <div class="tank-info">
-                        <h4>Reservatório 10000m³</h4>
-                        <p>
-                            <span class="text-pt">Para agricultura comercial e piscicultura, suportando tanques de peixes e irrigação de grandes áreas cultivadas.</span>
-                            <span class="text-en" style="display: none;">For commercial agriculture and fish farming, supporting fish tanks and irrigation of large cultivated areas.</span>
-                        </p>
-                        <span class="tank-capacity">10000 m³</span>
-                    </div>
-                </div>
-                
-                <div class="tank-card">
-                    <div class="tank-image">
-                        <img src="./img/reseva-04.jpeg" alt="Reservatório Personalizado" onerror="this.src='https://via.placeholder.com/300x200/1565C0/ffffff?text=Sob+Medida'">
-                    </div>
-                    <div class="tank-info">
-                        <h4>
-                            <span class="text-pt">Sob Medida</span>
-                            <span class="text-en" style="display: none;">Custom Made</span>
-                        </h4>
-                        <p>
-                            <span class="text-pt">Projetos personalizados para necessidades específicas, com dimensionamento técnico e materiais de alta durabilidade.</span>
-                            <span class="text-en" style="display: none;">Custom projects for specific needs, with technical sizing and high durability materials.</span>
-                        </p>
-                        <span class="tank-capacity">
-                            <span class="text-pt">Sob Consulta</span>
-                            <span class="text-en" style="display: none;">Upon Request</span>
-                        </span>
-                    </div>
-                </div>
-            </div>
-            
-            <div style="text-align: center; margin-top: 3rem;">
-                <a href="contacto.html" class="btn-primary" style="background: var(--white); color: var(--primary-color);">
-                    <span class="text-pt">Solicitar Orçamento</span>
-                    <span class="text-en" style="display: none;">Request Quote</span>
-                </a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- PROGRAMAS DE IMPACTO -->
-    <section class="impact-programs">
+        <!-- Introdução - projectos personalizados -->
+        <section>
+            <div class="container">
+                <div class="projects-intro">
+                    <h2>
+                        <span class="text-pt">Projectos Personalizados</span>
+                        <span class="text-en hidden">Custom Projects</span>
+                    </h2>
+                    <p>
+                        <span class="text-pt">Desenvolvemos projectos personalizados de energia sustentável, adaptados às necessidades específicas de cada cliente. Analisamos detalhadamente o consumo energético, o potencial de aproveitamento de resíduos e as condições locais para criar soluções eficientes, económicas e perfeitamente alinhadas com a realidade de famílias, produtores rurais e pequenas e médias empresas.</span>
+                        <span class="text-en hidden">We develop customized sustainable energy projects, adapted to the specific needs of each client. We analyze in detail the energy consumption, the potential for waste utilization and local conditions to create efficient, economical solutions perfectly aligned with the reality of families, rural producers and small and medium enterprises.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projecto em destaque -->
+        <section>
+            <div class="container">
+                <div class="featured-project">
+                    <div class="featured-image">
+                        <img src="img/projecto-destaque.jpeg" alt="Projecto em comunidade rural com kits biodigestores BioPower" width="800" height="600" loading="lazy">
+                    </div>
+                    <div class="featured-content">
+                        <h2>
+                            <span class="text-pt">Projecto em Comunidade Rural</span>
+                            <span class="text-en hidden">Rural Community Project</span>
+                        </h2>
+                        <p>
+                            <span class="text-pt">Implementação de mais de 40 kits biodigestores BioPower em comunidades rurais nas províncias de Maputo e Inhambane, beneficiando mais de 400 pessoas com acesso a biogás para cozinhar, iluminação e biofertilizante para agricultura familiar. O projecto resultou na redução de 45 toneladas de emissões de CO₂ por ano e na criação de uma horta comunitária que abastece a merenda escolar local.</span>
+                            <span class="text-en hidden">Implementation of over 40 BioPower biodigester kits in rural communities in the provinces of Maputo and Inhambane, benefiting more than 400 people with access to biogas for cooking, lighting, and biofertilizer for family farming. The project resulted in a reduction of 45 tonnes of CO₂ emissions per year and the creation of a community garden that supplies the local school lunch program.</span>
+                        </p>
+
+                        <div class="project-meta">
+                            <div class="project-meta-item">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <span class="text-pt">Maputo, Inhambane, Moçambique</span>
+                                <span class="text-en hidden">Maputo, Inhambane, Mozambique</span>
+                            </div>
+                            <div class="project-meta-item">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <span>2025</span>
+                            </div>
+                            <div class="project-meta-item">
+                                <i class="fas fa-users" aria-hidden="true"></i>
+                                <span class="text-pt">400 pessoas</span>
+                                <span class="text-en hidden">400 people</span>
+                            </div>
+                        </div>
+
+                        <a href="contacto.html" class="btn-primary btn-start">
+                            <span class="text-pt">Solicitar Projecto Semelhante</span>
+                            <span class="text-en hidden">Request Similar Project</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projectos realizados -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Projectos Realizados</span>
+                    <span class="text-en hidden">Completed Projects</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="text-pt">Conheça alguns dos nossos projectos que já fazem a diferença em comunidades e propriedades rurais.</span>
+                    <span class="text-en hidden">Learn about some of our projects that are already making a difference in communities and rural properties.</span>
+                </p>
+
+                <div class="projects-grid">
+
+                    <!-- Projecto 1: Biodigestor em zona rural -->
+                    <div class="project-card">
+                        <div class="project-card-image">
+                            <img src="img/biodigestor-zona-rural.jpeg" alt="Biodigestor em zona rural" width="400" height="300" loading="lazy">
+                            <span class="project-card-category">
+                                <span class="text-pt">Familiar</span>
+                                <span class="text-en hidden">Family</span>
+                            </span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>
+                                <span class="text-pt">Biodigestor em Zona Rural</span>
+                                <span class="text-en hidden">Biodigester in Rural Area</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Instalação de Biodigestor BioPower em zona rural para fornecer biogás para uma família composta por 8 pessoas e biofertilizante para a horta que a família possui, reduzindo custos com gás de cozinha e carvão vegetal em 70%.</span>
+                                <span class="text-en hidden">Installation of a BioPower biodigester in a rural area to supply biogas to a family of 8 people and biofertilizer for their vegetable garden, reducing costs on cooking gas and charcoal by 70%.</span>
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="project-location">
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                    <!-- TODO: indicar o local do projecto (PT e EN) -->
+                                </div>
+                                <a href="contacto.html" class="project-link">
+                                    <span class="text-pt">Detalhes</span>
+                                    <span class="text-en hidden">Details</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projecto 2: Biogás para criação de galinhas -->
+                    <div class="project-card">
+                        <div class="project-card-image">
+                            <img src="img/sistema-biogás-granja.jpeg" alt="Granja avícola com sistema de biogás" width="400" height="300" loading="lazy">
+                            <span class="project-card-category">
+                                <span class="text-pt">Agroindústria</span>
+                                <span class="text-en hidden">Agribusiness</span>
+                            </span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>
+                                <span class="text-pt">Aproveitamento e reutilização do esterco de galinha em sistemas de biogás</span>
+                                <span class="text-en hidden">Utilization and reuse of chicken manure in biogas systems</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Projecto de aproveitamento de resíduos avícolas para geração de energia e produção de biofertilizante em granja de médio porte com 5.000 aves, gerando economia de 40% nos custos energéticos.</span>
+                                <span class="text-en hidden">Project for the use of poultry waste for energy generation and biofertilizer production in a medium-sized farm with 5,000 birds, generating 40% savings in energy costs.</span>
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="project-location">
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                    <!-- TODO: indicar o local do projecto (PT e EN) -->
+                                </div>
+                                <a href="contacto.html" class="project-link">
+                                    <span class="text-pt">Detalhes</span>
+                                    <span class="text-en hidden">Details</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projecto 3: Estufa agrícola -->
+                    <div class="project-card">
+                        <div class="project-card-image">
+                            <img src="img/estufa.jpeg" alt="Estufa agrícola" width="400" height="300" loading="lazy">
+                            <span class="project-card-category">
+                                <span class="text-pt">Agricultura</span>
+                                <span class="text-en hidden">Agriculture</span>
+                            </span>
+                        </div>
+                        <div class="project-card-content">
+                            <!-- O título fala de biofertilizante mas o texto descreve aquecimento com biogás: confirmar qual é o correcto -->
+                            <h3>
+                                <span class="text-pt">Estufa Agrícola com Biofertilizante</span>
+                                <span class="text-en hidden">Agricultural Greenhouse with Biofertilizer</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Implementação de sistema de aquecimento para estufa agrícola utilizando biogás, permitindo produção durante todo o ano e aumentando a produtividade em 60% para uma cooperativa de 25 famílias.</span>
+                                <span class="text-en hidden">Implementation of a heating system for an agricultural greenhouse using biogas, allowing year-round production and increasing productivity by 60% for a cooperative of 25 families.</span>
+                            </p>
+                            <div class="project-card-footer">
+                                <div class="project-location">
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                    <!-- TODO: indicar o local do projecto (PT e EN) -->
+                                </div>
+                                <a href="contacto.html" class="project-link">
+                                    <span class="text-pt">Detalhes</span>
+                                    <span class="text-en hidden">Details</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservatórios de água -->
+        <section class="water-tanks-section">
+            <div class="container">
+                <div class="water-tanks-header">
+                    <h2>
+                        <span class="text-pt">Reservatórios de Água</span>
+                        <span class="text-en hidden">Water Reservoirs</span>
+                    </h2>
+                    <p>
+                        <span class="text-pt">Dimensionamento e construção de reservatórios de água para diversas aplicabilidades, desde agricultura familiar até projectos de piscicultura e abastecimento comunitário.</span>
+                        <span class="text-en hidden">Sizing and construction of water reservoirs for various applications, from family farming to fish farming projects and community supply.</span>
+                    </p>
+                </div>
+
+                <!-- ATENÇÃO: o texto original dizia m³ mas o alt e as imagens de substituição diziam litros (1000L, 5000L, 10000L).
+                     Confirmar a unidade correcta (m³ ou litros) e corrigir nos títulos, nas capacidades e nos alt. -->
+                <div class="tanks-grid">
+
+                    <div class="tank-card">
+                        <div class="tank-image">
+                            <img src="img/reservatório-01.jpeg" alt="Reservatório de água de 1000 m³" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="tank-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 1000 m³</span>
+                                <span class="text-en hidden">1000 m³ Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Ideal para uso doméstico e pequenas hortas familiares, garantindo água durante todo o ano para até 5 famílias.</span>
+                                <span class="text-en hidden">Ideal for domestic use and small family gardens, guaranteeing water throughout the year for up to 5 families.</span>
+                            </p>
+                            <span class="tank-capacity">1000 m³</span>
+                        </div>
+                    </div>
+
+                    <div class="tank-card">
+                        <div class="tank-image">
+                            <img src="img/reservatório-02.jpeg" alt="Reservatório de água de 5000 m³" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="tank-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 5000 m³</span>
+                                <span class="text-en hidden">5000 m³ Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Para propriedades rurais e agricultura familiar, permitindo irrigação de até 2 hectares e criação de pequenos animais.</span>
+                                <span class="text-en hidden">For rural properties and family farming, allowing irrigation of up to 2 hectares and raising small animals.</span>
+                            </p>
+                            <span class="tank-capacity">5000 m³</span>
+                        </div>
+                    </div>
+
+                    <div class="tank-card">
+                        <div class="tank-image">
+                            <img src="img/reservatório-03.jpeg" alt="Reservatório de água de 10000 m³" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="tank-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 10000 m³</span>
+                                <span class="text-en hidden">10000 m³ Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Para agricultura comercial e piscicultura, suportando tanques de peixes e irrigação de grandes áreas cultivadas.</span>
+                                <span class="text-en hidden">For commercial agriculture and fish farming, supporting fish tanks and irrigation of large cultivated areas.</span>
+                            </p>
+                            <span class="tank-capacity">10000 m³</span>
+                        </div>
+                    </div>
+
+                    <div class="tank-card">
+                        <div class="tank-image">
+                            <img src="img/reservatório-04.jpeg" alt="Reservatório de água personalizado" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="tank-info">
+                            <h3>
+                                <span class="text-pt">Sob Medida</span>
+                                <span class="text-en hidden">Custom Made</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Projectos personalizados para necessidades específicas, com dimensionamento técnico e materiais de alta durabilidade.</span>
+                                <span class="text-en hidden">Custom projects for specific needs, with technical sizing and high durability materials.</span>
+                            </p>
+                            <span class="tank-capacity">
+                                <span class="text-pt">Sob Consulta</span>
+                                <span class="text-en hidden">Upon Request</span>
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="water-tanks-cta">
+                    <a href="contacto.html" class="btn-primary btn-light">
+                        <span class="text-pt">Solicitar Orçamento</span>
+                        <span class="text-en hidden">Request a Quote</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programas de impacto -->
+        <section class="impact-programs">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="text-pt">Programas de Impacto</span>
+                    <span class="text-en hidden">Impact Programs</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="text-pt">Parcerias estratégicas que potenciam resultados e transformam comunidades.</span>
+                    <span class="text-en hidden">Strategic partnerships that enhance results and transform communities.</span>
+                </p>
+
+                <div class="impact-grid">
+
+                    <div class="impact-card">
+                        <div class="impact-icon">
+                            <i class="fas fa-handshake" aria-hidden="true"></i>
+                        </div>
+                        <h3>
+                            <span class="text-pt">Parcerias Institucionais</span>
+                            <span class="text-en hidden">Institutional Partnerships</span>
+                        </h3>
+                        <p>
+                            <span class="text-pt">A BioPower da SolarGas Energy promove um futuro de pecuária e agricultura regenerativa através de parcerias com empresas, governos e instituições comprometidas com o desenvolvimento sustentável e a economia circular.</span>
+                            <span class="text-en hidden">BioPower from SolarGas Energy promotes a future of regenerative livestock and agriculture through partnerships with companies, governments and institutions committed to sustainable development and the circular economy.</span>
+                        </p>
+                        <div class="impact-stats">
+                            <div class="stat">+12</div>
+                            <div class="stat-label">
+                                <span class="text-pt">Parcerias Ativas</span>
+                                <span class="text-en hidden">Active Partnerships</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="impact-card">
+                        <div class="impact-icon">
+                            <i class="fas fa-globe-africa" aria-hidden="true"></i>
+                        </div>
+                        <h3>
+                            <span class="text-pt">Combate às Alterações Climáticas</span>
+                            <span class="text-en hidden">Climate Change Combat</span>
+                        </h3>
+                        <p>
+                            <span class="text-pt">Apoiamos o desenvolvimento do acesso a energia limpa através de projectos de investimento na redução das emissões de carbono, contribuindo para as metas globais de descarbonização e gerando créditos de carbono para os nossos parceiros.</span>
+                            <span class="text-en hidden">We support the development of access to clean energy through investment projects to reduce carbon emissions, contributing to global decarbonization goals and generating carbon credits for our partners.</span>
+                        </p>
+                        <div class="impact-stats">
+                            <div class="stat">-45%</div>
+                            <div class="stat-label">
+                                <span class="text-pt">Redução de Emissões</span>
+                                <span class="text-en hidden">Emission Reduction</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="impact-card">
+                        <div class="impact-icon">
+                            <i class="fas fa-seedling" aria-hidden="true"></i>
+                        </div>
+                        <h3>
+                            <span class="text-pt">Agricultura Regenerativa</span>
+                            <span class="text-en hidden">Regenerative Agriculture</span>
+                        </h3>
+                        <p>
+                            <span class="text-pt">Transformamos resíduos orgânicos em biofertilizante de alta qualidade, promovendo práticas agrícolas sustentáveis e regenerativas que recuperam solos degradados e aumentam a produtividade sem produtos químicos.</span>
+                            <span class="text-en hidden">We transform organic waste into high-quality biofertilizer, promoting sustainable and regenerative agricultural practices that recover degraded soils and increase productivity without chemicals.</span>
+                        </p>
+                        <div class="impact-stats">
+                            <div class="stat">+500</div>
+                            <div class="stat-label">
+                                <span class="text-pt">Agricultores Beneficiados</span>
+                                <span class="text-en hidden">Farmers Benefited</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada para acção -->
         <div class="container">
-            <h2 class="section-title">
-                <span class="text-pt">Programas de Impacto</span>
-                <span class="text-en" style="display: none;">Impact Programs</span>
-            </h2>
-            <p class="section-subtitle">
-                <span class="text-pt">Parcerias estratégicas que potencializam resultados e transformam comunidades.</span>
-                <span class="text-en" style="display: none;">Strategic partnerships that enhance results and transform communities.</span>
-            </p>
-            
-            <div class="impact-grid">
-                <div class="impact-card">
-                    <div class="impact-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>
-                        <span class="text-pt">Parcerias Institucionais</span>
-                        <span class="text-en" style="display: none;">Institutional Partnerships</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">A BioPower da SolarGas Energy promove um futuro de pecuária e agricultura regenerativa através de parcerias com empresas, governos e instituições comprometidas com o desenvolvimento sustentável e a economia circular.</span>
-                        <span class="text-en" style="display: none;">BioPower from SolarGas Energy promotes a future of regenerative livestock and agriculture through partnerships with companies, governments and institutions committed to sustainable development and the circular economy.</span>
-                    </p>
-                    <div class="impact-stats">
-                        <div class="stat">+12</div>
-                        <div class="stat-label">
-                            <span class="text-pt">Parcerias Ativas</span>
-                            <span class="text-en" style="display: none;">Active Partnerships</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="impact-card">
-                    <div class="impact-icon">
-                        <i class="fas fa-globe-africa"></i>
-                    </div>
-                    <h3>
-                        <span class="text-pt">Combate às Alterações Climáticas</span>
-                        <span class="text-en" style="display: none;">Climate Change Combat</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">Apoiamos o desenvolvimento do acesso a energia limpa através de projetos de investimento na redução das emissões de carbono, contribuindo para as metas globais de descarbonização e gerando créditos de carbono para nossos parceiros.</span>
-                        <span class="text-en" style="display: none;">We support the development of access to clean energy through investment projects to reduce carbon emissions, contributing to global decarbonization goals and generating carbon credits for our partners.</span>
-                    </p>
-                    <div class="impact-stats">
-                        <div class="stat">-45%</div>
-                        <div class="stat-label">
-                            <span class="text-pt">Redução de Emissões</span>
-                            <span class="text-en" style="display: none;">Emission Reduction</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="impact-card">
-                    <div class="impact-icon">
-                        <i class="fas fa-seedling"></i>
-                    </div>
-                    <h3>
-                        <span class="text-pt">Agricultura Regenerativa</span>
-                        <span class="text-en" style="display: none;">Regenerative Agriculture</span>
-                    </h3>
-                    <p>
-                        <span class="text-pt">Transformamos resíduos orgânicos em biofertilizante de alta qualidade, promovendo práticas agrícolas sustentáveis e regenerativas que recuperam solos degradados e aumentam a produtividade sem productos químicos.</span>
-                        <span class="text-en" style="display: none;">We transform organic waste into high-quality biofertilizer, promoting sustainable and regenerative agricultural practices that recover degraded soils and increase productivity without chemicals.</span>
-                    </p>
-                    <div class="impact-stats">
-                        <div class="stat">+500</div>
-                        <div class="stat-label">
-                            <span class="text-pt">Agricultores Beneficiados</span>
-                            <span class="text-en" style="display: none;">Farmers Benefited</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <section class="cta-section">
+                <h2>
+                    <span class="text-pt">Vamos Desenvolver o Seu Projecto?</span>
+                    <span class="text-en hidden">Shall We Develop Your Project?</span>
+                </h2>
 
-    <!-- CTA SECTION -->
-    <div class="container">
-        <div class="cta-section">
-            <h2>
-                <span class="text-pt">Vamos Desenvolver Seu Projecto?</span>
-                <span class="text-en" style="display: none;">Shall We Develop Your Project?</span>
-            </h2>
-            
-            <p>
-                <span class="text-pt">Entre em contacto para discutirmos suas necessidades e criarmos uma solução personalizada que transforme a realidade da sua comunidade, propriedade ou negócio.</span>
-                <span class="text-en" style="display: none;">Contact us to discuss your needs and create a customized solution that transforms the reality of your community, property or business.</span>
-            </p>
-            
-            <a href="contacto.html" class="btn-primary">
-                <span class="text-pt">Solicitar Projecto</span>
-                <span class="text-en" style="display: none;">Request Project</span>
-            </a>
-        </div>
-    </div>
+                <p>
+                    <span class="text-pt">Entre em contacto para discutirmos as suas necessidades e criarmos uma solução personalizada que transforme a realidade da sua comunidade, propriedade ou negócio.</span>
+                    <span class="text-en hidden">Contact us to discuss your needs and create a customized solution that transforms the reality of your community, property or business.</span>
+                </p>
 
-    <!-- Footer -->
+                <a href="contacto.html" class="btn-primary">
+                    <span class="text-pt">Solicitar Projecto</span>
+                    <span class="text-en hidden">Request Project</span>
+                </a>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-info">
-                    <div class="logo-container">
-                        <img src="./img/Logo.png" alt="Solar Gás Energy" onerror="this.src='https://via.placeholder.com/150x60/2E7D32/ffffff?text=Solar+Gas'">
-                    </div>
-                    <p>
-                        <span class="text-pt">Energia limpa e sustentável</span>
-                        <span class="text-en" style="display: none;">Clean and sustainable energy</span>
-                    </p>
+            <div class="footer-info">
+                <div class="logo-container">
+                    <img src="img/logo.png" alt="SolarGas Energy">
                 </div>
-                
-                <div class="footer-links">
-                    <h4>
-                        <span class="text-pt">Links Rápidos</span>
-                        <span class="text-en" style="display: none;">Quick Links</span>
-                    </h4>
-                    <ul>
-                        <li><a href="index.html" data-pt="Home" data-en="Home">Home</a></li>
-                        <li><a href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a></li>
-                        <li><a href="produtos.html" data-pt="Produtos" data-en="Products">Produtos</a></li>
-                        <li><a href="servicos.html" data-pt="Serviços" data-en="Services">Serviços</a></li>
-                        <li><a href="projectos.html" data-pt="Projectos" data-en="Projects">Projectos</a></li>
-                        <li><a href="contacto.html" data-pt="Contacto" data-en="Contact">Contacto</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-social">
-                    <h4>
-                        <span class="text-pt">Redes Sociais</span>
-                        <span class="text-en" style="display: none;">Social Media</span>
-                    </h4>
-                    <div class="social-icons">
-                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/solargas_energy" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/company/solargas-energy-lda/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
                 <p>
-                    <span class="text-pt">&copy; 2026 SolarGas Energy. Todos os direitos reservados.</span>
-                    <span class="text-en" style="display: none;">&copy; 2026 Solar Gas Energy. All rights reserved.</span>
+                    <span class="text-pt">Energia limpa e sustentável</span>
+                    <span class="text-en hidden">Clean and sustainable energy</span>
                 </p>
             </div>
+
+            <div class="footer-links">
+                <h3>
+                    <span class="text-pt">Links Rápidos</span>
+                    <span class="text-en hidden">Quick Links</span>
+                </h3>
+                <ul>
+                    <li>
+                        <a href="inicio.html">
+                            <span class="text-pt">Início</span>
+                            <span class="text-en hidden">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">
+                            <span class="text-pt">Sobre</span>
+                            <span class="text-en hidden">About us</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html">
+                            <span class="text-pt">Produtos</span>
+                            <span class="text-en hidden">Products</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="serviços.html">
+                            <span class="text-pt">Serviços</span>
+                            <span class="text-en hidden">Services</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projectos.html">
+                            <span class="text-pt">Projectos</span>
+                            <span class="text-en hidden">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contacto.html">
+                            <span class="text-pt">Contacto</span>
+                            <span class="text-en hidden">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>
+                    <span class="text-pt">Redes Sociais</span>
+                    <span class="text-en hidden">Social Media</span>
+                </h3>
+                <div class="social-icons">
+                    <!-- TODO: colocar o link real do Facebook (ou remover este ícone) -->
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/solargas_energy" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/company/solargas-energy-lda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span class="text-pt">&copy; 2026 SolarGas Energy. Todos os direitos reservados.</span>
+                <span class="text-en hidden">&copy; 2026 SolarGas Energy. All rights reserved.</span>
+            </p>
         </div>
     </footer>
 
-    <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/258857530213" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/258857530213" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
     </a>
 
-    <!-- Script COMPLETO -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            
-            // ==================== MENU MOBILE ====================
-            const hamburger = document.querySelector('.hamburger');
-            const navMenu = document.querySelector('.nav-menu');
-            const body = document.body;
-            const dropdowns = document.querySelectorAll('.dropdown');
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
 
-            if (hamburger && navMenu) {
-                // Toggle menu
-                hamburger.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    
-                    this.classList.toggle('active');
-                    navMenu.classList.toggle('active');
-                    body.classList.toggle('menu-open');
-                });
-
-                // Fechar menu ao clicar em links (exceto dropdown toggle)
-                document.querySelectorAll('.nav-menu a:not(.dropdown-toggle)').forEach(link => {
-                    link.addEventListener('click', function() {
-                        hamburger.classList.remove('active');
-                        navMenu.classList.remove('active');
-                        body.classList.remove('menu-open');
-                        
-                        // Fechar todos os dropdowns
-                        dropdowns.forEach(drop => drop.classList.remove('active'));
-                    });
-                });
-
-                // Fechar menu ao clicar fora
-                document.addEventListener('click', function(e) {
-                    if (navMenu.classList.contains('active') && 
-                        !navMenu.contains(e.target) && 
-                        !hamburger.contains(e.target)) {
-                        hamburger.classList.remove('active');
-                        navMenu.classList.remove('active');
-                        body.classList.remove('menu-open');
-                        
-                        // Fechar todos os dropdowns
-                        dropdowns.forEach(drop => drop.classList.remove('active'));
-                    }
-                });
-
-                // Fechar menu ao redimensionar para desktop
-                window.addEventListener('resize', function() {
-                    if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
-                        hamburger.classList.remove('active');
-                        navMenu.classList.remove('active');
-                        body.classList.remove('menu-open');
-                        
-                        // Fechar todos os dropdowns
-                        dropdowns.forEach(drop => drop.classList.remove('active'));
-                    }
-                });
-
-                // Dropdown para mobile
-                if (window.innerWidth <= 768) {
-                    dropdowns.forEach(dropdown => {
-                        const link = dropdown.querySelector('.dropdown-toggle');
-                        if (link) {
-                            link.addEventListener('click', function(e) {
-                                e.preventDefault();
-                                e.stopPropagation();
-                                
-                                // Fechar outros dropdowns
-                                dropdowns.forEach(d => {
-                                    if (d !== dropdown) d.classList.remove('active');
-                                });
-                                
-                                dropdown.classList.toggle('active');
-                            });
-                        }
-                    });
-                }
-            }
-
-            // ==================== SISTEMA DE TRADUÇÃO ====================
-            const langButtons = document.querySelectorAll('.lang-btn');
-            
-            function setLanguage(lang) {
-                // Atualizar botões ativos
-                langButtons.forEach(btn => {
-                    if (btn.dataset.lang === lang) {
-                        btn.classList.add('active');
-                    } else {
-                        btn.classList.remove('active');
-                    }
-                });
-
-                // Mostrar/esconder elementos de texto
-                document.querySelectorAll('.text-pt, .text-en').forEach(el => {
-                    if (el.classList.contains(`text-${lang}`)) {
-                        el.style.display = '';
-                    } else {
-                        el.style.display = 'none';
-                    }
-                });
-
-                // Atualizar links do menu e footer
-                document.querySelectorAll('.nav-menu a, .footer-links a').forEach(link => {
-                    if (link.dataset && link.dataset[lang]) {
-                        if (link.classList.contains('dropdown-toggle')) {
-                            const span = link.querySelector(`.text-${lang}`);
-                            if (span) span.style.display = '';
-                            const otherSpan = link.querySelector(`.text-${lang === 'pt' ? 'en' : 'pt'}`);
-                            if (otherSpan) otherSpan.style.display = 'none';
-                        } else {
-                            link.textContent = link.dataset[lang];
-                        }
-                    }
-                });
-
-                // Salvar preferência
-                localStorage.setItem('preferred-language', lang);
-                
-                // Atualizar atributo lang do HTML
-                document.documentElement.lang = lang;
-            }
-
-            // Adicionar eventos aos botões de idioma
-            langButtons.forEach(btn => {
-                btn.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    setLanguage(this.dataset.lang);
-                });
-            });
-
-            // Carregar idioma salvo
-            const savedLang = localStorage.getItem('preferred-language');
-            if (savedLang && (savedLang === 'pt' || savedLang === 'en')) {
-                setLanguage(savedLang);
-            } else {
-                setLanguage('pt');
-            }
-
-            // ==================== HEADER SCROLL EFFECT ====================
-            const header = document.querySelector('.header');
-            
-            window.addEventListener('scroll', function() {
-                if (window.scrollY > 100) {
-                    header.style.background = 'rgba(255,255,255,0.98)';
-                    header.style.backdropFilter = 'blur(10px)';
-                    header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-                } else {
-                    header.style.background = 'var(--white)';
-                    header.style.backdropFilter = 'none';
-                    header.style.boxShadow = 'var(--shadow)';
-                }
-            });
-
-            // ==================== ACTIVE MENU ITEM ====================
-            const currentPage = window.location.pathname.split('/').pop();
-            const menuItems = document.querySelectorAll('.nav-menu a:not(.dropdown-toggle)');
-            
-            menuItems.forEach(item => {
-                const href = item.getAttribute('href');
-                if (href === currentPage || 
-                    (currentPage === '' && href === 'index.html') ||
-                    (currentPage === 'projectos.html' && href === 'projectos.html')) {
-                    item.classList.add('active');
-                }
-            });
-
-            // ==================== ANIMAÇÃO DE ENTRADA ====================
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                    }
-                });
-            }, observerOptions);
-
-            document.querySelectorAll('.project-card, .impact-card, .tank-card, .testimonial-card').forEach(el => {
-                el.style.opacity = '0';
-                el.style.transform = 'translateY(20px)';
-                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-                observer.observe(el);
-            });
-
-        });
-    </script>
 </body>
 </html>
