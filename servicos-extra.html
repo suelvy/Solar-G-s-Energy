@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços Extras | SolarGas Energy</title>
+    <meta name="description" content="Dimensionamento de reservatórios e tanques de água e de biodigestores de grande dimensão: serviços extras da SolarGas Energy para agricultura, piscicultura e abastecimento comunitário.">
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
+    <!-- Ícones (Font Awesome) - deve vir antes do teu CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho (barra superior + idioma + menu) -->
+    <header>
+
+        <!-- Barra superior -->
+        <div class="top-bar">
+            <i class="fas fa-clock" aria-hidden="true"></i>
+            <span class="text-pt">Seg-Sex: 08:00-17:00 | Sáb/Dom/Feriados: Fechado</span>
+            <span class="text-en hidden">Mon-Fri: 08:00-17:00 | Sat/Sun/Holidays: Closed</span>
+        </div>
+
+        <!-- Seletor de idioma -->
+        <div class="language-selector">
+            <button type="button" class="lang-btn active" data-lang="pt" aria-label="Português">PT</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-label="English">ENG</button>
+        </div>
+
+        <!-- Logótipo + menu -->
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logotipo da SolarGas Energy">
+                <span>SolarGas Energy</span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <ul class="lista" id="menu-principal">
+                    <li>
+                        <a href="index.html">
+                            <span class="text-pt">Início</span>
+                            <span class="text-en hidden">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">
+                            <span class="text-pt">Sobre</span>
+                            <span class="text-en hidden">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html">
+                            <span class="text-pt">Produtos</span>
+                            <span class="text-en hidden">Products</span>
+                        </a>
+                    </li>
+
+                    <!-- Dropdown de Serviços (secção activa) -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle active" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Serviços</span>
+                            <span class="text-en hidden">Services</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="servicos.html">
+                                    <i class="fas fa-cogs" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços</span>
+                                    <span class="text-en hidden">Services</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="servicos-extra.html" aria-current="page">
+                                    <i class="fas fa-water" aria-hidden="true"></i>
+                                    <span class="text-pt">Serviços Extras</span>
+                                    <span class="text-en hidden">Extra Services</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown de Projectos -->
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                            <span class="text-pt">Projectos</span>
+                            <span class="text-en hidden">Projects</span>
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="projectos.html">
+                                    <i class="fas fa-clipboard-list" aria-hidden="true"></i>
+                                    <span class="text-pt">Nossos Projectos</span>
+                                    <span class="text-en hidden">Our Projects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="galeria-projectos.html">
+                                    <i class="fas fa-images" aria-hidden="true"></i>
+                                    <span class="text-pt">Galeria Projectos</span>
+                                    <span class="text-en hidden">Projects Gallery</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            <span class="text-pt">Contacto</span>
+                            <span class="text-en hidden">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero da página -->
+        <section class="page-hero">
+            <div class="hero-background">
+                <!-- Ajusta width e height para as dimensões reais da imagem -->
+                <img src="img/servicos-extras-hero.jpeg" alt="Serviços extras da SolarGas Energy" width="1600" height="600">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>
+                    <span class="text-pt">Serviços Extras</span>
+                    <span class="text-en hidden">Extra Services</span>
+                </h1>
+                <p>
+                    <span class="text-pt">Soluções completas para gestão de água e dimensionamento de sistemas</span>
+                    <span class="text-en hidden">Complete solutions for water management and system sizing</span>
+                </p>
+            </div>
+        </section>
+
+        <div class="container">
+
+            <!-- Botão voltar -->
+            <a href="servicos.html" class="back-button">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                <span class="text-pt">Voltar para Serviços</span>
+                <span class="text-en hidden">Back to Services</span>
+            </a>
+
+            <!-- Parte 1: reservatórios de água -->
+            <section class="reservoirs-section">
+                <h2 class="section-title">
+                    <span class="text-pt">Dimensionamento de Reservatórios de Água</span>
+                    <span class="text-en hidden">Sizing of Water Reservoirs</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="text-pt">Soluções para armazenamento de água em diferentes capacidades, ideais para agricultura, piscicultura e abastecimento comunitário</span>
+                    <span class="text-en hidden">Storage solutions for water in different capacities, ideal for agriculture, fish farming and community supply</span>
+                </p>
+
+                <div class="reservoirs-grid">
+
+                    <div class="reservoir-card">
+                        <div class="reservoir-image">
+                            <img src="img/reservatório-01.jpeg" alt="Reservatório de água de 1000 litros" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="reservoir-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 1000 L</span>
+                                <span class="text-en hidden">1000 L Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Ideal para uso doméstico e pequenas hortas familiares, garantindo água durante todo o ano para até 5 famílias.</span>
+                                <span class="text-en hidden">Ideal for domestic use and small family gardens, guaranteeing water throughout the year for up to 5 families.</span>
+                            </p>
+                            <span class="reservoir-capacity">
+                                <span class="text-pt">1000 Litros</span>
+                                <span class="text-en hidden">1000 Litres</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="reservoir-card">
+                        <div class="reservoir-image">
+                            <img src="img/reservatório-02.jpeg" alt="Reservatório de água de 5000 litros" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="reservoir-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 5000 L</span>
+                                <span class="text-en hidden">5000 L Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Para propriedades rurais e agricultura familiar, permitindo irrigação de até 2 hectares e criação de pequenos animais.</span>
+                                <span class="text-en hidden">For rural properties and family farming, allowing irrigation of up to 2 hectares and raising small animals.</span>
+                            </p>
+                            <span class="reservoir-capacity">
+                                <span class="text-pt">5000 Litros</span>
+                                <span class="text-en hidden">5000 Litres</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="reservoir-card">
+                        <div class="reservoir-image">
+                            <img src="img/reservatório-03.jpeg" alt="Reservatório de água de 10000 litros" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="reservoir-info">
+                            <h3>
+                                <span class="text-pt">Reservatório 10000 L</span>
+                                <span class="text-en hidden">10000 L Reservoir</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Para agricultura comercial e piscicultura, suportando tanques de peixes e irrigação de grandes áreas cultivadas.</span>
+                                <span class="text-en hidden">For commercial agriculture and fish farming, supporting fish tanks and irrigation of large cultivated areas.</span>
+                            </p>
+                            <span class="reservoir-capacity">
+                                <span class="text-pt">10000 Litros</span>
+                                <span class="text-en hidden">10000 Litres</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="reservoir-card">
+                        <div class="reservoir-image">
+                            <img src="img/reservatório-04.jpeg" alt="Reservatório de água sob medida" width="300" height="200" loading="lazy">
+                        </div>
+                        <div class="reservoir-info">
+                            <h3>
+                                <span class="text-pt">Sob Medida</span>
+                                <span class="text-en hidden">Custom Made</span>
+                            </h3>
+                            <p>
+                                <span class="text-pt">Projectos personalizados para necessidades específicas, com dimensionamento técnico e materiais de alta durabilidade.</span>
+                                <span class="text-en hidden">Custom projects for specific needs, with technical sizing and high durability materials.</span>
+                            </p>
+                            <span class="reservoir-capacity">
+                                <span class="text-pt">Sob Consulta</span>
+                                <span class="text-en hidden">Upon Request</span>
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Parte 2: dimensionamento de tanques de água e biodigestor de grande dimensão -->
+            <section class="sizing-section">
+                <h2 class="section-title">
+                    <span class="text-pt">Dimensionamento Especializado</span>
+                    <span class="text-en hidden">Specialized Sizing</span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="text-pt">Projectos personalizados para necessidades específicas de armazenamento de água e sistemas de biogás de grande porte</span>
+                    <span class="text-en hidden">Customized projects for specific water storage needs and large-scale biogas systems</span>
+                </p>
+
+                <div class="sizing-grid">
+
+                    <!-- Dimensionamento de tanques de água -->
+                    <div class="sizing-card">
+                        <div class="sizing-icon">
+                            <i class="fas fa-tint" aria-hidden="true"></i>
+                        </div>
+                        <h3>
+                            <span class="text-pt">Dimensionamento de Tanques de Água</span>
+                            <span class="text-en hidden">Water Tank Sizing</span>
+                        </h3>
+
+                        <p class="text-pt">
+                            Realizamos o dimensionamento técnico de tanques de água de acordo com as necessidades específicas de cada cliente, considerando:
+                        </p>
+                        <ul class="sizing-features text-pt">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Consumo diário e procura de água</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Área disponível para instalação</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Tipo de uso (doméstico, agrícola, comercial)</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Períodos de seca e chuvas na região</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Materiais mais adequados (polietileno, fibra, alvenaria)</li>
+                        </ul>
+
+                        <p class="text-en hidden">
+                            We carry out technical sizing of water tanks according to each client's specific needs, considering:
+                        </p>
+                        <ul class="sizing-features text-en hidden">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Daily consumption and water demand</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Available installation area</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Type of use (domestic, agricultural, commercial)</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Dry and rainy seasons in the region</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Most suitable materials (polyethylene, fibre, masonry)</li>
+                        </ul>
+
+                        <a href="contacto.html" class="btn-sizing">
+                            <span class="text-pt">Solicitar Dimensionamento</span>
+                            <span class="text-en hidden">Request Sizing</span>
+                        </a>
+                    </div>
+
+                    <!-- Biodigestor de grande dimensão (personalizado) -->
+                    <div class="sizing-card">
+                        <div class="sizing-icon">
+                            <i class="fas fa-industry" aria-hidden="true"></i>
+                        </div>
+                        <h3>
+                            <span class="text-pt">Biodigestor de Grande Dimensão (Personalizado)</span>
+                            <span class="text-en hidden">Large-Scale Biodigester (Customized)</span>
+                        </h3>
+
+                        <p class="text-pt">
+                            Desenvolvemos projectos de biodigestores de grande porte para produtores rurais, cooperativas e agroindústrias, com dimensionamento baseado em:
+                        </p>
+                        <ul class="sizing-features text-pt">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Volume diário de resíduos orgânicos disponíveis</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Procura de energia (cozinha, aquecimento, eletricidade)</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Necessidade de biofertilizante para produção agrícola</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Espaço disponível para instalação</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Capacidade de expansão futura</li>
+                        </ul>
+
+                        <p class="text-en hidden">
+                            We develop large-scale biodigester projects for rural producers, cooperatives and agribusinesses, with sizing based on:
+                        </p>
+                        <ul class="sizing-features text-en hidden">
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Daily volume of organic waste available</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Energy demand (cooking, heating, electricity)</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Biofertilizer needs for agricultural production</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Available installation space</li>
+                            <li><i class="fas fa-check-circle" aria-hidden="true"></i> Future expansion capacity</li>
+                        </ul>
+
+                        <a href="contacto.html" class="btn-sizing">
+                            <span class="text-pt">Solicitar Projecto</span>
+                            <span class="text-en hidden">Request Project</span>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Chamada para acção -->
+            <section class="cta-section">
+                <h2>
+                    <span class="text-pt">Precisa de um projecto personalizado?</span>
+                    <span class="text-en hidden">Need a customized project?</span>
+                </h2>
+                <p>
+                    <span class="text-pt">Entre em contacto para discutirmos as suas necessidades e criarmos a melhor solução para si.</span>
+                    <span class="text-en hidden">Contact us to discuss your needs and create the best solution for you.</span>
+                </p>
+                <a href="contacto.html" class="btn-primary">
+                    <span class="text-pt">Solicitar Orçamento</span>
+                    <span class="text-en hidden">Request a Quote</span>
+                </a>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-info">
+                <div class="logo-container">
+                    <img src="img/logo.png" alt="SolarGas Energy">
+                </div>
+                <p>
+                    <span class="text-pt">Energia limpa e sustentável</span>
+                    <span class="text-en hidden">Clean and sustainable energy</span>
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>
+                    <span class="text-pt">Links Rápidos</span>
+                    <span class="text-en hidden">Quick Links</span>
+                </h3>
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <span class="text-pt">Início</span>
+                            <span class="text-en hidden">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="sobre.html">
+                            <span class="text-pt">Sobre</span>
+                            <span class="text-en hidden">About us</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="produtos.html">
+                            <span class="text-pt">Produtos</span>
+                            <span class="text-en hidden">Products</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="servicos.html">
+                            <span class="text-pt">Serviços</span>
+                            <span class="text-en hidden">Services</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projectos.html">
+                            <span class="text-pt">Projectos</span>
+                            <span class="text-en hidden">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contacto.html">
+                            <span class="text-pt">Contacto</span>
+                            <span class="text-en hidden">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>
+                    <span class="text-pt">Redes Sociais</span>
+                    <span class="text-en hidden">Social Media</span>
+                </h3>
+                <div class="social-icons">
+                    <!-- TODO: colocar o link real do Facebook (ou remover este ícone) -->
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/solargas_energy" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/company/solargas-energy-lda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                <span class="text-pt">&copy; 2026 SolarGas Energy. Todos os direitos reservados.</span>
+                <span class="text-en hidden">&copy; 2026 SolarGas Energy. All rights reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/258857530213" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>
